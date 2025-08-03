@@ -1,0 +1,5 @@
+outs:
+- md5: ee65d82c0728d0248cf2f9e39ce7240c
+  size: 648117
+  hash: md5
+  path: asus_laptops_detailed.csv
